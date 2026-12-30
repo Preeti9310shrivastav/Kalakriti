@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="sandBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF0E1"/>
+      <stop offset="100%" stop-color="#E7D3B5"/>
+    </linearGradient>
+    <linearGradient id="crimsonSilk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A91D3A"/>
+      <stop offset="50%" stop-color="#7D1128"/>
+      <stop offset="100%" stop-color="#4B0716"/>
+    </linearGradient>
+    <linearGradient id="zariGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E6B325"/>
+      <stop offset="50%" stop-color="#FCE38A"/>
+      <stop offset="100%" stop-color="#C58B16"/>
+    </linearGradient>
+    <filter id="silkShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#331115" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#sandBg)"/>
+  <!-- Folded Banarasi Katan Silk Layers -->
+  <g filter="url(#silkShadow)">
+    <rect x="115" y="135" width="370" height="335" rx="22" fill="url(#crimsonSilk)"/>
+    <!-- Zari Pallu Border Band -->
+    <rect x="115" y="340" width="370" height="86" fill="url(#zariGold)" opacity="0.92"/>
+    <rect x="115" y="352" width="370" height="62" fill="#630B1D" opacity="0.88"/>
+    <!-- Woven Gold Kadhua Paisleys / Bootis -->
+    <g fill="url(#zariGold)">
+      <circle cx="185" cy="200" r="10"/><circle cx="262" cy="200" r="10"/><circle cx="338" cy="200" r="10"/><circle cx="415" cy="200" r="10"/>
+      <circle cx="222" cy="265" r="10"/><circle cx="300" cy="265" r="10"/><circle cx="378" cy="265" r="10"/>
+    </g>
+    <g fill="none" stroke="url(#zariGold)" stroke-width="2.5">
+      <path d="M140 383 Q170 360 200 383 T260 383 T320 383 T380 383 T440 383 T475 383"/>
+      <circle cx="200" cy="383" r="12"/><circle cx="300" cy="383" r="12"/><circle cx="400" cy="383" r="12"/>
+    </g>
+    <!-- Diagonal Silk Fold Highlight -->
+    <path d="M115 155 Q300 120 485 170 L485 135 L115 135 Z" fill="#C72C4B" opacity="0.55"/>
+    <!-- Silk Tassels -->
+    <g stroke="#FCE38A" stroke-width="3" stroke-linecap="round">
+      <line x1="150" y1="470" x2="145" y2="512"/><line x1="185" y1="470" x2="182" y2="514"/>
+      <line x1="220" y1="470" x2="218" y2="512"/><line x1="255" y1="470" x2="254" y2="514"/>
+      <line x1="295" y1="470" x2="295" y2="514"/><line x1="335" y1="470" x2="336" y2="514"/>
+      <line x1="375" y1="470" x2="377" y2="512"/><line x1="415" y1="470" x2="418" y2="514"/>
+      <line x1="450" y1="470" x2="454" y2="512"/>
+    </g>
+  </g>
+</svg>

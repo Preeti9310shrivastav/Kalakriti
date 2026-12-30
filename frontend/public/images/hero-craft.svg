@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bgGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF5E6"/>
+      <stop offset="55%" stop-color="#F6E2C4"/>
+      <stop offset="100%" stop-color="#E7C294"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="50%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#FFB703" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#D95D39" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#D95D39" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="potGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D46A43"/>
+      <stop offset="65%" stop-color="#A63E1E"/>
+      <stop offset="100%" stop-color="#6F2310"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7D060"/>
+      <stop offset="50%" stop-color="#C98A1B"/>
+      <stop offset="100%" stop-color="#7B4E08"/>
+    </linearGradient>
+    <linearGradient id="silkGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9E1B32"/>
+      <stop offset="55%" stop-color="#6E0F21"/>
+      <stop offset="100%" stop-color="#4A0815"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#3E1E0E" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgGlow)"/>
+  <circle cx="400" cy="255" r="270" fill="url(#sunHalo)"/>
+
+  <!-- Intricate Mandala Backdrop -->
+  <g transform="translate(400,260)" opacity="0.22" stroke="#8B2635" fill="none">
+    <circle r="215" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle r="190" stroke-width="2"/>
+    <circle r="150" stroke-width="1.5"/>
+    <circle r="105" stroke-width="2" stroke-dasharray="4 5"/>
+    <g stroke-width="1.5">
+      <ellipse rx="28" ry="185"/>
+      <ellipse rx="28" ry="185" transform="rotate(30)"/>
+      <ellipse rx="28" ry="185" transform="rotate(60)"/>
+      <ellipse rx="28" ry="185" transform="rotate(90)"/>
+      <ellipse rx="28" ry="185" transform="rotate(120)"/>
+      <ellipse rx="28" ry="185" transform="rotate(150)"/>
+    </g>
+  </g>
+
+  <!-- Sandstone Arch Frame -->
+  <path d="M90 540 L90 220 Q90 80 400 80 Q710 80 710 220 L710 540" fill="none" stroke="#B84A27" stroke-width="3" opacity="0.35"/>
+  <path d="M110 540 L110 230 Q110 102 400 102 Q690 102 690 230 L690 540" fill="none" stroke="#C98A1B" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.45"/>
+
+  <!-- Wooden Artisan Platform -->
+  <ellipse cx="400" cy="495" rx="280" ry="34" fill="#5C3218" opacity="0.2"/>
+  <rect x="130" y="472" width="540" height="26" rx="10" fill="#703E1F"/>
+  <rect x="145" y="472" width="510" height="7" rx="4" fill="#9B5B32"/>
+
+  <!-- Draped Banarasi Silk Sash (Left) -->
+  <g filter="url(#softShadow)">
+    <path d="M145 472 C160 360 190 295 255 280 C285 335 280 415 265 472 Z" fill="url(#silkGrad)"/>
+    <path d="M168 472 C180 380 205 322 248 308" fill="none" stroke="#F4C95D" stroke-width="3" stroke-dasharray="5 4"/>
+    <path d="M185 472 C196 392 218 345 256 332" fill="none" stroke="#F4C95D" stroke-width="2"/>
+    <circle cx="220" cy="390" r="10" fill="none" stroke="#F4C95D" stroke-width="2"/>
+    <circle cx="220" cy="390" r="4" fill="#F4C95D"/>
+  </g>
+
+  <!-- Central Terracotta Amphora -->
+  <g filter="url(#softShadow)" transform="translate(400,320)">
+    <path d="M-42 -118 Q0 -130 42 -118 L30 -90 Q98 -45 90 55 Q82 128 45 152 L-45 152 Q-82 128 -90 55 Q-98 -45 -30 -90 Z" fill="url(#potGrad)"/>
+    <ellipse cx="0" cy="-118" rx="42" ry="10" fill="#8C2F14"/>
+    <ellipse cx="0" cy="-118" rx="31" ry="6" fill="#3D1206"/>
+    <!-- Folk White Slip Band -->
+    <path d="M-84 10 Q0 32 84 10" fill="none" stroke="#FFF4DF" stroke-width="5"/>
+    <path d="M-87 30 Q0 52 87 30" fill="none" stroke="#FFB703" stroke-width="3"/>
+    <path d="M-76 -15 L-56 5 L-36 -15 L-16 5 L4 -15 L24 5 L44 -15 L64 5 L80 -12" fill="none" stroke="#FFF4DF" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="-48" cy="65" r="7" fill="#FFF4DF"/>
+    <circle cx="0" cy="76" r="9" fill="#FFB703"/>
+    <circle cx="48" cy="65" r="7" fill="#FFF4DF"/>
+  </g>
+
+  <!-- Brass Oil Lamp (Diya) Right -->
+  <g filter="url(#softShadow)" transform="translate(575,390)">
+    <rect x="-32" y="68" width="64" height="14" rx="6" fill="url(#brassGrad)"/>
+    <path d="M-12 68 L-8 10 L8 10 L12 68 Z" fill="url(#brassGrad)"/>
+    <path d="M-46 5 Q0 28 46 5 Q24 -12 0 -10 Q-24 -12 -46 5 Z" fill="url(#brassGrad)"/>
+    <ellipse cx="0" cy="-18" rx="7" ry="16" fill="#FF9F1C"/>
+    <ellipse cx="0" cy="-15" rx="3.5" ry="9" fill="#FFF3B0"/>
+  </g>
+
+  <!-- Framed Madhubani Peacock Accent (Top Left/Right) -->
+  <g filter="url(#softShadow)" transform="translate(175,165) rotate(-6)">
+    <rect x="0" y="0" width="110" height="130" rx="6" fill="#FFF8EB" stroke="#7A3B1E" stroke-width="5"/>
+    <rect x="9" y="9" width="92" height="112" fill="none" stroke="#B84A27" stroke-width="2"/>
+    <circle cx="55" cy="54" r="24" fill="#1F5E5B"/>
+    <path d="M55 30 Q72 54 55 78 Q38 54 55 30 Z" fill="#FFB703"/>
+    <circle cx="55" cy="54" r="7" fill="#9E1B32"/>
+    <path d="M22 96 Q55 76 88 96" fill="none" stroke="#1D4E89" stroke-width="4"/>
+  </g>
+
+  <!-- Blue Pottery Plate (Right) -->
+  <g filter="url(#softShadow)" transform="translate(610,215)">
+    <circle r="68" fill="#1D4E89"/>
+    <circle r="58" fill="#E8F4FA"/>
+    <circle r="44" fill="none" stroke="#1A759F" stroke-width="3" stroke-dasharray="5 4"/>
+    <circle r="18" fill="#1D4E89"/>
+    <g fill="#2A9D8F">
+      <circle cx="0" cy="-32" r="6"/><circle cx="32" cy="0" r="6"/>
+      <circle cx="0" cy="32" r="6"/><circle cx="-32" cy="0" r="6"/>
+      <circle cx="22" cy="-22" r="5"/><circle cx="22" cy="22" r="5"/>
+      <circle cx="-22" cy="22" r="5"/><circle cx="-22" cy="-22" r="5"/>
+    </g>
+    <circle r="7" fill="#FFB703"/>
+  </g>
+</svg>

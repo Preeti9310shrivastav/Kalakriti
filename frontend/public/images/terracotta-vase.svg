@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="warmWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF3E7"/>
+      <stop offset="100%" stop-color="#ECD6BD"/>
+    </linearGradient>
+    <linearGradient id="clayBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D96B43"/>
+      <stop offset="65%" stop-color="#AD401D"/>
+      <stop offset="100%" stop-color="#70230D"/>
+    </linearGradient>
+    <filter id="clayShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#451D0D" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#warmWall)"/>
+  <!-- Kutch Terracotta Pitcher -->
+  <g filter="url(#clayShadow)" transform="translate(245,315)">
+    <path d="M-38 -155 L38 -155 L26 -110 Q112 -52 105 56 Q96 148 48 175 L-48 175 Q-96 148 -105 56 Q-112 -52 -26 -110 Z" fill="url(#clayBody)"/>
+    <ellipse cx="0" cy="-155" rx="44" ry="12" fill="#8E2D12"/>
+    <ellipse cx="0" cy="-155" rx="32" ry="7" fill="#461306"/>
+    <!-- White Geru Folk Geometry -->
+    <path d="M-98 -10 Q0 20 98 -10" fill="none" stroke="#FFF6E8" stroke-width="6"/>
+    <path d="M-102 18 Q0 48 102 18" fill="none" stroke="#F4A261" stroke-width="4"/>
+    <path d="M-85 -38 L-58 -15 L-31 -38 L-4 -15 L23 -38 L50 -15 L77 -38" fill="none" stroke="#FFF6E8" stroke-width="4"/>
+    <g fill="#FFF6E8">
+      <circle cx="-54" cy="70" r="8"/><circle cx="0" cy="84" r="10"/><circle cx="54" cy="70" r="8"/>
+    </g>
+  </g>
+  <!-- Pair of Kulhad Cups -->
+  <g filter="url(#clayShadow)" transform="translate(435,425)">
+    <path d="M-40 -52 L40 -52 L28 62 Q0 72 -28 62 Z" fill="url(#clayBody)"/>
+    <ellipse cx="0" cy="-52" rx="40" ry="10" fill="#8E2D12"/>
+    <path d="M-36 -18 Q0 -4 36 -18" fill="none" stroke="#FFF6E8" stroke-width="4"/>
+    <circle cx="0" cy="14" r="6" fill="#FFF6E8"/>
+  </g>
+  <g filter="url(#clayShadow)" transform="translate(382,456)">
+    <path d="M-30 -40 L30 -40 L22 48 Q0 56 -22 48 Z" fill="url(#clayBody)"/>
+    <ellipse cx="0" cy="-40" rx="30" ry="8" fill="#8E2D12"/>
+    <path d="M-26 -12 Q0 -2 26 -12" fill="none" stroke="#FFF6E8" stroke-width="3.5"/>
+  </g>
+</svg>
