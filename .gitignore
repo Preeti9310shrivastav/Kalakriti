@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local Embedded MongoDB Data & Uploads
+.mongo-data/
+kalakriti.db
+
+# Frontend Build Output
+dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
